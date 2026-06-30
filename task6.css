@@ -1,0 +1,25 @@
+.slider{
+    width:500px;
+    margin:auto;
+    position:relative;
+}
+
+.slide{
+    width:100%;
+    display:none;
+}
+
+button{
+    position:absolute;
+    top:45%;
+    font-size:20px;
+}
+
+button:first-of-type{
+    left:10px;
+}
+
+button:last-of-type{
+    right:10px;
+}
+
